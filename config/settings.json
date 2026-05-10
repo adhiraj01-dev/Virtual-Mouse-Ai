@@ -1,0 +1,54 @@
+{
+  "camera_index": 0,
+  "frame_width": 640,
+  "frame_height": 480,
+  "target_fps": 60,
+  "smoothing_alpha": 0.35,
+  "kalman_enabled": true,
+  "dead_zone": 8,
+  "sensitivity": 1.5,
+  "confidence_threshold": 0.82,
+  "gesture_hold_frames": 6,
+  "scroll_speed": 3,
+  "volume_step": 5,
+  "brightness_step": 5,
+  "gpu_acceleration": false,
+  "dark_mode": true,
+  "show_landmarks": true,
+  "show_fps": true,
+  "model_path": "ai_model/model.h5",
+  "active_profile": "default",
+  "gesture_profiles": {
+    "default": {
+      "open_palm": "move_cursor",
+      "fist": "left_click",
+      "pinch": "drag",
+      "peace": "right_click",
+      "thumbs_up": "scroll_up",
+      "thumbs_down": "scroll_down",
+      "swipe_left": "alt_tab_prev",
+      "swipe_right": "alt_tab_next",
+      "two_finger_tap": "middle_click",
+      "spread": "screenshot"
+    },
+    "media": {
+      "open_palm": "move_cursor",
+      "fist": "media_play_pause",
+      "swipe_right": "media_next",
+      "swipe_left": "media_prev",
+      "thumbs_up": "volume_up",
+      "thumbs_down": "volume_down",
+      "peace": "screenshot"
+    },
+    "gaming": {
+      "open_palm": "move_cursor",
+      "fist": "left_click",
+      "peace": "right_click",
+      "pinch": "drag",
+      "thumbs_up": "scroll_up",
+      "thumbs_down": "scroll_down",
+      "swipe_right": "alt_tab_next",
+      "swipe_left": "alt_tab_prev"
+    }
+  }
+}

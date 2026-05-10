@@ -1,0 +1,48 @@
+/* GestureOS — Global QSS Stylesheet */
+/* Loaded by main.py via app.setStyleSheet() */
+
+QScrollBar:vertical {
+    background: #0a0c10;
+    width: 8px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: #1e2a3a;
+    border-radius: 4px;
+    min-height: 20px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #00f5d4;
+}
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background: #0a0c10;
+    height: 8px;
+    border-radius: 4px;
+}
+QScrollBar::handle:horizontal {
+    background: #1e2a3a;
+    border-radius: 4px;
+    min-width: 20px;
+}
+QScrollBar::handle:horizontal:hover {
+    background: #00f5d4;
+}
+
+QToolTip {
+    background: #141920;
+    color: #00f5d4;
+    border: 1px solid #00f5d4;
+    font-family: "Courier New";
+    font-size: 10px;
+    padding: 4px 8px;
+}
+
+QMessageBox {
+    background: #0f1318;
+    color: #e2e8f0;
+}

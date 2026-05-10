@@ -1,0 +1,36 @@
+# GestureOS — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# ── Core computer vision ──────────────────────────────────────────────────
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# ── AI / ML (choose one or both) ─────────────────────────────────────────
+# TensorFlow (recommended, GPU support via tensorflow-gpu)
+tensorflow>=2.13.0
+# PyTorch (fallback — uncomment if TF is unavailable)
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# ── Desktop automation ────────────────────────────────────────────────────
+pyautogui>=0.9.54
+pynput>=1.7.6
+
+# ── GUI ───────────────────────────────────────────────────────────────────
+PyQt6>=6.5.0
+
+# ── System controls ───────────────────────────────────────────────────────
+screen-brightness-control>=0.23.0
+
+# ── Windows-only volume control (optional) ───────────────────────────────
+# pycaw>=20230407        # Uncomment on Windows
+# comtypes>=1.2.0        # Uncomment on Windows
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+psutil>=5.9.0           # System performance monitoring (optional in GUI)
+Pillow>=10.0.0          # Screenshot saving support
+
+# ── Development / optional ───────────────────────────────────────────────
+# matplotlib>=3.7.0     # For dataset visualisation during training
+# scikit-learn>=1.3.0   # For dataset splitting / metrics

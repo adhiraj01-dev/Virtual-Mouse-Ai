@@ -1,0 +1,27 @@
+[00:35:30] INFO     GestureOS — Starting GestureOS...
+[00:35:30] INFO     GestureOS — Config loaded from disk.
+[00:37:25] INFO     GestureOS — Starting GestureOS...
+[00:37:25] INFO     GestureOS — Config loaded from disk.
+[00:37:25] INFO     GestureOS — GestureOS GUI launched.
+[00:37:32] INFO     GestureOS.pipeline — GesturePipeline created.
+[00:38:10] INFO     GestureOS.pipeline — GesturePipeline created.
+[00:41:26] INFO     GestureOS — Starting GestureOS...
+[00:41:26] INFO     GestureOS — Config loaded from disk.
+[00:41:27] INFO     GestureOS — GestureOS GUI launched.
+[00:41:30] INFO     GestureOS.pipeline — GesturePipeline created.
+[00:47:23] INFO     GestureOS — Starting GestureOS...
+[00:47:23] INFO     GestureOS — Config loaded from disk.
+[00:47:24] INFO     GestureOS — GestureOS GUI launched.
+[00:47:31] INFO     GestureOS.pipeline — GesturePipeline created.
+[00:59:33] INFO     GestureOS — Starting GestureOS...
+[00:59:33] INFO     GestureOS — Config loaded from disk.
+[00:59:34] INFO     GestureOS — GestureOS GUI launched.
+[00:59:36] INFO     GestureOS.pipeline — GesturePipeline created.
+[00:59:40] INFO     GestureOS.tracker — HandTracker initialised (max_hands=2)
+[00:59:40] INFO     GestureOS.smoother — CursorSmoother: alpha=0.35, dz=8, sens=1.50, kalman=True
+[00:59:43] INFO     GestureOS.classifier — Using PyTorch backend for gesture AI.
+[00:59:43] INFO     GestureOS.gestures — GestureEngine initialised (hold=6, thresh=0.82)
+[00:59:43] INFO     GestureOS.controller — DesktopController initialised (Windows, 1920x1200)
+[00:59:44] INFO     GestureOS.pipeline — Pipeline running (cam=0, 640x480)
+[01:07:35] INFO     GestureOS.tracker — HandTracker closed.
+[01:07:35] INFO     GestureOS.pipeline — Pipeline stopped.
